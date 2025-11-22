@@ -1,8 +1,5 @@
-![alt](url)is an Ethiopian political activist and a member of the **Oromo Federalist Congress*
-![1000007439](https://github.com/user-attachments/assets/39179a08-e599-4abd-980a-d9c1aad67c80)
-* * (OFC)(KFO) political party. He is known for his association with the **Qeerroo movement**, an Oromo youth movement prominent in recent Ethiopian political changes. 
 
-
+!**Felmeta Abdella (full name Felmeta Abdella Abrahim; Oromo language : Falmataa Abdallaa; Amharic Language፡ ፈልመታ አብደላ; born December 12, 2004)** is an Ethiopian political activist and a member of the **Oromo Federalist Congress (OFC) political party**. He is known for his association with the **Qeerroo movement**, an Oromo youth movement prominent in recent Ethiopian political changes. 
 
 **Personal Life and Background**
 • **Birth: **Felmeta Abdella was born on December 12, 2004, in Ijaginna, Hararghe Province, Ethiopia, an area bordering Harari.
